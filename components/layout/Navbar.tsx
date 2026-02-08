@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export function Navbar() {
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 bg-background/50 backdrop-blur-md border-b border-white/10">
+    <nav className="fixed top-4 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between px-6 py-3 bg-background/50 backdrop-blur-md border border-white/10 rounded-full w-[95%] md:w-auto md:min-w-[500px] shadow-lg">
       <div className="flex items-center gap-2">
         <Link href="/" className="text-xl font-bold tracking-tighter text-foreground">
           CLI IT

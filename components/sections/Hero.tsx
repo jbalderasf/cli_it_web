@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section className="relative w-full min-h-screen flex flex-col items-center justify-center overflow-hidden bg-background">
       {/* Orb Background */}
-      <div className="absolute inset-0 w-full h-full pointer-events-none z-0 mt-20">
+      <div className="absolute inset-0 w-full h-full pointer-events-none z-0">
          <Orb
             hoverIntensity={0.5}
             rotateOnHover={true}
