@@ -6,17 +6,26 @@ export function Footer() {
     <footer className="w-full border-t border-border bg-background/50 backdrop-blur-xl">
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-6 px-6 py-8 md:flex-row md:gap-0">
         <div className="text-sm text-muted-foreground">
-          <p>CLI IT Consultoría © {new Date().getFullYear()}. Todos los derechos reservados.</p>
+          <p>
+            CLI IT Consultoría © {new Date().getFullYear()}. Todos los derechos
+            reservados.
+          </p>
         </div>
 
         <nav className="flex gap-8 text-sm font-medium text-foreground/80">
-          <Link href="#servicios" className="hover:text-primary transition-colors">
+          <Link
+            href="#services"
+            className="hover:text-primary transition-colors"
+          >
             Servicios
           </Link>
-          <Link href="#nosotros" className="hover:text-primary transition-colors">
+          <Link href="#about" className="hover:text-primary transition-colors">
             Nosotros
           </Link>
-          <Link href="#contacto" className="hover:text-primary transition-colors">
+          <Link
+            href="#contact"
+            className="hover:text-primary transition-colors"
+          >
             Contacto
           </Link>
         </nav>

@@ -72,6 +72,7 @@ export default function Services() {
 
   return (
     <section
+      id="services"
       ref={ref}
       className="py-24 bg-slate-50 relative overflow-hidden rounded-3xl border border-border/50"
     >
