@@ -15,8 +15,8 @@ export default function Home() {
       <Services />
       <ServiceDetails />
       <AISolutions />
-      <Contact />
       <Sponsors />
+      <Contact />
       <Footer />
     </main>
   );
