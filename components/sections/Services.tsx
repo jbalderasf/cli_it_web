@@ -71,7 +71,10 @@ export default function Services() {
   };
 
   return (
-    <section ref={ref} className="py-24 bg-slate-50 relative overflow-hidden">
+    <section
+      ref={ref}
+      className="py-24 bg-slate-50 relative overflow-hidden rounded-3xl border border-border/50"
+    >
       {/* Background decorations */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute top-[-10%] right-[-5%] w-96 h-96 bg-purple-100 rounded-full blur-3xl opacity-30" />

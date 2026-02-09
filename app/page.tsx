@@ -13,8 +13,8 @@ export default function Home() {
       <Hero />
       <Sponsors />
       <Services />
-      <AISolutions />
       <ServiceDetails />
+      <AISolutions />
       <Footer />
     </main>
   );
